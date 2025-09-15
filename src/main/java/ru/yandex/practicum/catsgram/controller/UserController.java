@@ -23,7 +23,7 @@ public class UserController {
     }
 
     @PostMapping
-    @ResponseStatus(code = HttpStatus.OK)
+    @ResponseStatus(HttpStatus.CREATED)
     public User addUser(@RequestBody User newUser) {
         return userService.addUser(newUser);
     }
